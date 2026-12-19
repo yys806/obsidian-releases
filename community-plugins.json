@@ -82941,5 +82941,12 @@
     "author": "leeruolin",
     "description": "在 Obsidian 侧栏一边看网页视频、一边做笔记：左右摆放、时间戳、截图、收藏；学习计时和日报/周报/月报（多P学习内容，Pro）；Pro 解锁全部 AI：DeepSeek/OpenAI、AI课件、撤销整理、行内来源、自定义提示词、AI对话、长期记忆、笔记工具；免费版保留视频播放、时间戳、截图、收藏等功能。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "leeruolin/video-notes-obsidian"
+  },
+  {
+    "id": "shufang",
+    "name": "书房 OB-Reader",
+    "author": "Leo Yu",
+    "description": "书房：本地 EPUB 阅读库（书架/阅读器/划线摘录/进度）+ 影视库（封面墙、评分、影评、筛选、排序、拖动自定义顺序、简介），界面跟随 Obsidian 主题。",
+    "repo": "yys806/OB-Reader"
   }
 ]
